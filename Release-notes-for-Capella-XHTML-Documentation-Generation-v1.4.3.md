@@ -1,0 +1,22 @@
+# Compatibility
+
+This release is compatible with Capella 1.4.2
+
+# Modifications
+
+## User eXperience improvement
+
+* Performance improvement
+
+## New contents / content improvements
+
+* Typo on the Modes and States Diagram description of transitions
+* PVMT properties display corrected to hide Properties definitions and only keep instantiations
+
+## New features
+
+* Make diagram tree optional
+
+# List of fixes
+
+[Bugs](https://bugs.eclipse.org/bugs/buglist.cgi?bug_status=RESOLVED&bug_status=CLOSED&classification=Polarsys&component=GenDoc%20HTML&list_id=20094198&product=Capella&query_format=advanced&resolution=FIXED&target_milestone=1.4.2&target_milestone=1.4.3)
