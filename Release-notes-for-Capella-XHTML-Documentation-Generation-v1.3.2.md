@@ -4,14 +4,13 @@ This release is compatible with Capella 1.3.0 and Capella 1.3.1
 
 # Modifications
 
+## User eXperience improvement
+
 * Performance improvement
-
-# User eXperience improvement
-
 * Progress bar feedback improvement
 * Details the progress of the different generation phases
 
-# New contents / content improvements
+## New contents / content improvements
 
 * Navigable tree of diagrams in architecture level page
 * Navigable tree of applied (legacy) requirements on model elements pages
@@ -22,11 +21,11 @@ This release is compatible with Capella 1.3.0 and Capella 1.3.1
 * Diagrams navigation: resolving issues of overlapping elements
 * Various fixes: ExchangeItems, StateMachine, Component, Function, Exchanges pages
 
-# Extensions
+## Extensions
 
 * Support the contribution with new HTML page and content generation
 
-# New features
+## New features
 
 * Enable/disable generation of the new pages: FunctionalExchange, ComponentExchange and PhysicalLink
 * Enable/disable generation of the Progress Overview and the status
