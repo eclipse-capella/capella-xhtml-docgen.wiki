@@ -33,16 +33,4 @@ This release is compatible with Capella 1.3.0 and Capella 1.3.1
 
 # List of fixes
 
-* https://bugs.polarsys.org/show_bug.cgi?id=2536
-* https://bugs.polarsys.org/show_bug.cgi?id=2539
-* https://bugs.polarsys.org/show_bug.cgi?id=2547
-* https://bugs.polarsys.org/show_bug.cgi?id=2648
-* https://bugs.polarsys.org/show_bug.cgi?id=2649
-* https://bugs.polarsys.org/show_bug.cgi?id=2654
-* https://bugs.polarsys.org/show_bug.cgi?id=2656
-* https://bugs.polarsys.org/show_bug.cgi?id=2658
-* https://bugs.polarsys.org/show_bug.cgi?id=2659
-* https://bugs.polarsys.org/show_bug.cgi?id=2666
-* https://bugs.polarsys.org/show_bug.cgi?id=2672
-* https://bugs.polarsys.org/show_bug.cgi?id=2673
-* https://bugs.polarsys.org/show_bug.cgi?id=2675
+Former Polarsys bugzilla bugs not accessible anymore: 2536, 2539, 2547, 2648, 2649, 2654, 2656, 2658, 2659, 2666, 2672, 2673, 2675
