@@ -19,4 +19,4 @@ This release is compatible with Capella 1.4.2
 
 # List of fixes
 
-[Bugs](https://bugs.eclipse.org/bugs/buglist.cgi?bug_status=RESOLVED&bug_status=CLOSED&classification=Polarsys&component=GenDoc%20HTML&list_id=20094198&product=Capella&query_format=advanced&resolution=FIXED&target_milestone=1.4.2&target_milestone=1.4.3)
+[Bugs](https://bugs.eclipse.org/bugs/buglist.cgi?bug_status=RESOLVED&bug_status=CLOSED&classification=Polarsys&component=GenDoc%20HTML&list_id=20094212&product=Capella&query_format=advanced&resolution=FIXED&target_milestone=1.4.1&target_milestone=1.4.2&target_milestone=1.4.3)
