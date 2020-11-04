@@ -32,4 +32,17 @@ This release is compatible with Capella 1.3.0 and Capella 1.3.1
 
 # List of fixes
 
-Former Polarsys bugzilla bugs not accessible anymore: 2536, 2539, 2547, 2648, 2649, 2654, 2656, 2658, 2659, 2666, 2672, 2673, 2675
+Former Polarsys bugzilla bugs not accessible anymore:
+* [2536] OperationActivity page has no link to OperationalInteractions
+* [2539] Contributing with new HTML pages for model elements
+* [2547] Tree view of diagrams in architecture levels
+* [2648] Display distinction between FunctionalChains/OperationalProcesses, Activity/Function, Interaction/FunctionExchange
+* [2649] Pseudo-state elements pages are not generated
+* [2654] NPE when no status in project
+* [2656] Elements navigation action area overlapping
+* [2658] Communication means navigation links does not exists
+* [2659] Source and target sections shall not exist for Interactions and Operational Communication means
+* [2666] Improve generation performances
+* [2672] Improve generation performances for diagrams generation
+* [2673] Index not displaying when newline in element name
+* [2675] Preferences initialization
