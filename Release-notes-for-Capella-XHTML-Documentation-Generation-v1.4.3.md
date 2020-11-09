@@ -15,7 +15,7 @@ This release is compatible with Capella 1.4.2
 
 ## New features
 
-* Make diagram tree optional
+* New preference to deactivate the generation of the diagram tree (generation is active by default)
 
 # List of fixes
 
