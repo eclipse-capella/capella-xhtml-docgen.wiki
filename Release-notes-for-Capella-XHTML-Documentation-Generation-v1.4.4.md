@@ -24,6 +24,7 @@ This release is compatible with Capella 1.4.2
 * [[566586](https://bugs.eclipse.org/bugs/show_bug.cgi?id=566586)] Broken file links with special characters in their name in generated documentation
 * [[566587](https://bugs.eclipse.org/bugs/show_bug.cgi?id=566587)] Copy/pasted images in richtext editor are not generated in documentation
 * [568490] XHTML DocGen exports both definition and instantiation of PVMT property
+* [569058] Special characters handling in search index
 * [[569431](https://bugs.eclipse.org/bugs/show_bug.cgi?id=569431)] Concepts names have too long names
 * [[569542](https://bugs.eclipse.org/bugs/show_bug.cgi?id=569542)] Broken file/image links added in a model element description causes generation failing
 * [569767] Capella index extension overrides index generation on non-Capella models
