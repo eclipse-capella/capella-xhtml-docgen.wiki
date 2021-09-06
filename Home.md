@@ -1,4 +1,4 @@
-= Capella - XHTML Documentation Generation =
+# Capella - XHTML Documentation Generation
 
 Capella's XHTML Documentation Generation AddOn extends Kitalpha's DocGen to provide customized output HTML files for Capella elements.
 
