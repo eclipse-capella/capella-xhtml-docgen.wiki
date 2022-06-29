@@ -4,7 +4,7 @@
 
 ### Getting Started
 
-[Introduction](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/User Manual/Introduction.mediawiki)
+[Introduction](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/User\ Manual/Introduction.mediawiki)
 
 ### Launching the documentation generation
 
