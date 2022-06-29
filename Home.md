@@ -4,11 +4,11 @@
 
 ### Getting Started
 
-[Introduction](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/User\ Manual/Introduction.mediawiki)
+[Introduction](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/User%20Manual/Introduction.mediawiki)
 
 ### Launching the documentation generation
 
-[Launching the documentation generation](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/User Manual/Functionalities.mediawiki)
+[Launching the documentation generation](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/User%20Manual/Functionalities.mediawiki)
 
 - [Complete documentation generation](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/common/capella-docgen-launch-complete.mediawiki)
 - [Selective documentation generation](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/common/capella-docgen-launch-selective.mediawiki)
