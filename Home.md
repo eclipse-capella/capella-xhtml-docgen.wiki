@@ -4,16 +4,16 @@
 
 ### Getting Started
 
-[Introduction](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/capella-docgen.mediawiki)
+[Introduction](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/User Manual/Introduction.mediawiki)
 
 ### Launching the documentation generation
 
-[Launching the documentation generation](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/common/capella-docgen-launch.mediawiki)
+[Launching the documentation generation](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/User Manual/Functionalities.mediawiki)
 
 - [Complete documentation generation](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/common/capella-docgen-launch-complete.mediawiki)
 - [Selective documentation generation](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/common/capella-docgen-launch-selective.mediawiki)
 - [Partial documentation generation](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/common/capella-docgen-launch-partial.mediawiki)
-- [HTML Production using command line](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/common/capella-docgen-commandline.mediawiki)
+- [HTML Production using command line](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/common/capella-docgen-commandline-support.mediawiki)
 
 ### Preferences
 
@@ -22,10 +22,6 @@
 ### Technology
 
 [Technology](https://github.com/eclipse/kitalpha/blob/master/Docgen/business/plugins/org.polarsys.kitalpha.doc.gen.business.core.doc/html/common/kitalpha-docgen-technology.mediawiki)
-
-### Resources
-
-[Resources](https://github.com/eclipse/capella-xhtml-docgen/blob/master/docgenhtml/plugins/org.polarsys.capella.docgen.doc/html/common/capella-docgen-resources.mediawiki)
 
 ### Extensions
 
